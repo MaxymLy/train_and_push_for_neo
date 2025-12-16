@@ -10,7 +10,7 @@ from sklearn.linear_model import SGDClassifier
 from sklearn.metrics import accuracy_score, log_loss
 from prometheus_client import CollectorRegistry, Gauge, push_to_gateway
 
-load_dotenv()
+load_dotenv()  # той, який у вас завжди в курсі. Головне там - креди до МінІО
 MLFLOW_TRACKING_URI = os.getenv("MLFLOW_TRACKING_URI", "http://localhost:5000")
 PUSHGATEWAY  = os.getenv("PUSHGATEWAY_URL", "http://localhost:9091")
 EXPERIMENT   = os.getenv("MLFLOW_EXPERIMENT", "iris-train")
